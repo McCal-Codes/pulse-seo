@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Pulse SEO
  * Description: Opinionated SEO layer for Pulse Magazine with strict defaults and minimal override surface.
- * Version: 0.2.1
+ * Version: 0.2.2
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: Pulse Magazine
